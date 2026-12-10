@@ -2344,16 +2344,6 @@ data \
 	icon: "0089",\
 	categories: [ "fetchr:ice_caves" ]\
 }
-
-# 008a: ice_ball
-data \
-	modify storage fetchr:registries items append value {\
-	id: "fetchr:ice_ball",\
-	item: { id: "minecraft:ice_ball" },\
-	translation: "item.minecraft.ice_ball",\
-	icon: "008a",\
-	categories: [ "fetchr:ice_caves" ]\
-}
 #NEUN_SCRIPT end
 
 # 0100: iron_block
