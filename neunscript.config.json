@@ -4,6 +4,7 @@
 	"target": "dist",
 	"vars": {
 		"version_long_name": "5.5",
+		"repository": "ksisco/bingo",
 		"rp_version": "44",
 		"realms": false
 	},

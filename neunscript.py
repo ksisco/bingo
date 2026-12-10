@@ -130,7 +130,8 @@ def main():
 			vars = {}
 		vars["builtin"] = {
 			"minecraft_version_info": mc_version_info,
-			"variant_name": variant if variant else ""
+			"variant_name": variant if variant else "",
+			"variant_suffix": variant_name_part
 		}
 		config["vars"] = vars
 
