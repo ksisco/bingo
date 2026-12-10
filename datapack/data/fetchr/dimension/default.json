@@ -8819,7 +8819,21 @@
 						"continentalness": [ 0.8, 1 ],
 						"erosion": [ -1, 1 ],
 						"temperature": [ -1, 1 ],
-						"humidity": [ -1, 1 ],
+						"NEUN_SCRIPT replace humidity until 123": [ -1, 1 ],
+						"humidity": [ -1, 0.7 ],
+						"depth": [ 0.2, 0.9 ],
+						"offset": 0
+					}
+				},
+				{
+					"NEUN_SCRIPT remove_self until 123": null,
+					"biome": "minecraft:ice_caves",
+					"parameters": {
+						"weirdness": [ 0.5, 1.1 ],
+						"continentalness": [ -1.05, -0.21 ],
+						"erosion": [ -1, 1 ],
+						"temperature": [ -1, -0.8 ],
+						"humidity": [ -1, 0.7 ],
 						"depth": [ 0.2, 0.9 ],
 						"offset": 0
 					}

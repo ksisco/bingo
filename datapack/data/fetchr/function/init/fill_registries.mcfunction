@@ -355,6 +355,14 @@ data \
 	name: { translate: "fetchr.category.bow" },\
 	tags: [ "fetchr:default" ]\
 }
+#NEUN_SCRIPT since 126
+data \
+	modify storage fetchr:registries categories append value {\
+	id: "fetchr:calcite",\
+	name: { translate: "fetchr.category.calcite" },\
+	tags: [ "fetchr:default" ]\
+}
+#NEUN_SCRIPT end
 data \
 	modify storage fetchr:registries categories append value {\
 	id: "fetchr:cherry_grove",\
@@ -459,6 +467,14 @@ data \
 	name: { translate: "fetchr.category.gunpowder" },\
 	tags: [ "fetchr:default" ]\
 }
+#NEUN_SCRIPT since 123
+data \
+	modify storage fetchr:registries categories append value {\
+	id: "fetchr:ice_caves",\
+	name: { translate: "fetchr.category.ice_caves" },\
+	tags: [ "fetchr:default" ]\
+}
+#NEUN_SCRIPT end
 data \
 	modify storage fetchr:registries categories append value {\
 	id: "fetchr:ink",\
@@ -2308,6 +2324,38 @@ data \
 }
 #NEUN_SCRIPT end
 
+#NEUN_SCRIPT since 123
+# 0088: icicle
+data \
+	modify storage fetchr:registries items append value {\
+	id: "fetchr:icicle",\
+	item: { id: "minecraft:icicle" },\
+	translation: "block.minecraft.icicle",\
+	icon: "0088",\
+	categories: [ "fetchr:ice_caves" ]\
+}
+
+# 0089: ice_crystal
+data \
+	modify storage fetchr:registries items append value {\
+	id: "fetchr:ice_crystal",\
+	item: { id: "minecraft:ice_crystal" },\
+	translation: "block.minecraft.ice_crystal",\
+	icon: "0089",\
+	categories: [ "fetchr:ice_caves" ]\
+}
+
+# 008a: ice_ball
+data \
+	modify storage fetchr:registries items append value {\
+	id: "fetchr:ice_ball",\
+	item: { id: "minecraft:ice_ball" },\
+	translation: "item.minecraft.ice_ball",\
+	icon: "008a",\
+	categories: [ "fetchr:ice_caves" ]\
+}
+#NEUN_SCRIPT end
+
 # 0100: iron_block
 data \
 	modify storage fetchr:registries items append value {\
@@ -2847,7 +2895,8 @@ data \
 }
 
 # 0132: calcite
-data \
+#NEUN_SCRIPT until 126
+#data \
 	modify storage fetchr:registries items append value {\
 	id: "fetchr:calcite",\
 	item: { id: "minecraft:calcite" },\
@@ -2856,6 +2905,18 @@ data \
 	categories: [ "fetchr:amethyst" ],\
 	weight: 2\
 }
+#NEUN_SCRIPT end
+#NEUN_SCRIPT since 126
+data \
+	modify storage fetchr:registries items append value {\
+	id: "fetchr:calcite",\
+	item: { id: "minecraft:calcite" },\
+	translation: "block.minecraft.calcite",\
+	icon: "0132",\
+	categories: [ "fetchr:calcite" ],\
+	weight: 2\
+}
+#NEUN_SCRIPT end
 
 #NEUN_SCRIPT since 58
 # 0133: chiseled_resin_bricks
@@ -2954,6 +3015,40 @@ data \
 	translation: "block.minecraft.straw_bed",\
 	icon: "013d",\
 	categories: [ "fetchr:wheat" ]\
+}
+#NEUN_SCRIPT end
+
+#NEUN_SCRIPT since 125.1
+# 013e: snow_bricks
+data \
+	modify storage fetchr:registries items append value {\
+	id: "fetchr:snow_bricks",\
+	item: { id: "minecraft:snow_bricks" },\
+	translation: "block.minecraft.snow_bricks",\
+	icon: "013e",\
+	categories: [ "fetchr:snowy_biomes" ]\
+}
+#NEUN_SCRIPT end
+
+#NEUN_SCRIPT since 126
+# 013f: polished_calcite
+data \
+	modify storage fetchr:registries items append value {\
+	id: "fetchr:polished_calcite",\
+	item: { id: "minecraft:polished_calcite" },\
+	translation: "block.minecraft.polished_calcite",\
+	icon: "013f",\
+	categories: [ "fetchr:calcite" ]\
+}
+
+# 0140: polished_calcite_bricks
+data \
+	modify storage fetchr:registries items append value {\
+	id: "fetchr:polished_calcite_bricks",\
+	item: { id: "minecraft:polished_calcite_bricks" },\
+	translation: "block.minecraft.polished_calcite_bricks",\
+	icon: "0140",\
+	categories: [ "fetchr:calcite" ]\
 }
 #NEUN_SCRIPT end
 

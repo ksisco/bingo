@@ -1,9 +1,9 @@
 {
 	"pack": {
-		"pack_format": 97,
+		"pack_format": 104,
 		"min_format": 34,
-		"max_format": 97,
-		"supported_formats": [ 34, 97 ],
+		"max_format": 104,
+		"supported_formats": [ 34, 104 ],
 		"description": "Fetchr resources"
 	}
 }

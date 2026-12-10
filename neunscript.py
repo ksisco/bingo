@@ -320,13 +320,7 @@ def iterate_files(config: dict, pack_config: dict, outpath: str, mc_versions: li
 				if min_pack_format < (16, 0) and main_pack_format >= (16, 0):
 					main_pack_format = (15, 0)
 
-		if remove_extensions is not None:
-			for i, ext in enumerate(remove_extensions):
-				remove_extensions[i] = "." + ext
-		if remove_extensions == None:
-			remove_extensions=()
-		else:
-			remove_extensions = tuple(remove_extensions)
+		remove_extensions = tuple("." + ext for ext in remove_extensions or ())
 
 		created_directories: set[str] = set()
 
