@@ -355,6 +355,14 @@ data \
 	name: { translate: "fetchr.category.bow" },\
 	tags: [ "fetchr:default" ]\
 }
+#NEUN_SCRIPT since 126
+data \
+	modify storage fetchr:registries categories append value {\
+	id: "fetchr:calcite",\
+	name: { translate: "fetchr.category.calcite" },\
+	tags: [ "fetchr:default" ]\
+}
+#NEUN_SCRIPT end
 data \
 	modify storage fetchr:registries categories append value {\
 	id: "fetchr:cherry_grove",\
@@ -2887,7 +2895,8 @@ data \
 }
 
 # 0132: calcite
-data \
+#NEUN_SCRIPT until 126
+#data \
 	modify storage fetchr:registries items append value {\
 	id: "fetchr:calcite",\
 	item: { id: "minecraft:calcite" },\
@@ -2896,6 +2905,18 @@ data \
 	categories: [ "fetchr:amethyst" ],\
 	weight: 2\
 }
+#NEUN_SCRIPT end
+#NEUN_SCRIPT since 126
+data \
+	modify storage fetchr:registries items append value {\
+	id: "fetchr:calcite",\
+	item: { id: "minecraft:calcite" },\
+	translation: "block.minecraft.calcite",\
+	icon: "0132",\
+	categories: [ "fetchr:calcite" ],\
+	weight: 2\
+}
+#NEUN_SCRIPT end
 
 #NEUN_SCRIPT since 58
 # 0133: chiseled_resin_bricks
@@ -3017,7 +3038,7 @@ data \
 	item: { id: "minecraft:polished_calcite" },\
 	translation: "block.minecraft.polished_calcite",\
 	icon: "013f",\
-	categories: [ "fetchr:amethyst" ]\
+	categories: [ "fetchr:calcite" ]\
 }
 
 # 0140: polished_calcite_bricks
@@ -3027,7 +3048,7 @@ data \
 	item: { id: "minecraft:polished_calcite_bricks" },\
 	translation: "block.minecraft.polished_calcite_bricks",\
 	icon: "0140",\
-	categories: [ "fetchr:amethyst" ]\
+	categories: [ "fetchr:calcite" ]\
 }
 #NEUN_SCRIPT end
 
