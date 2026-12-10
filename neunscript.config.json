@@ -1,10 +1,10 @@
 {
 	"name": "Fetchr",
-	"version": "5.4-beta3",
+	"version": "5.5",
 	"target": "dist",
 	"vars": {
-		"version_long_name": "5.4 Beta 3",
-		"rp_version": "43",
+		"version_long_name": "5.5",
+		"rp_version": "44",
 		"realms": false
 	},
 	"versions": {

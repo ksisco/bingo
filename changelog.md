@@ -1,3 +1,34 @@
+# 5.5
+
+5.5 brings compatibility with all Minecraft versions from 1.21 to 26.4 and adds
+new items from 26.4. It builds on the 5.4 betas, which are documented in
+`beta_changelogs/5.4.md`.
+
+## Changelog
+- Updated to 26.4
+  - All versions starting from 1.21 are still supported
+- When playing in 26.4 or later, ice caves can now appear
+
+## Item Pool Changes
+
+### Ice Caves
+New category, available in 26.4 and later.
+
+- Icicle
+- Ice Crystal
+- Ice Ball
+
+### Calcite
+New category, available in 26.4 and later. In earlier versions, calcite remains
+part of the Amethyst category.
+
+- Calcite (previously in Amethyst)
+- Polished Calcite
+- Polished Calcite Bricks
+
+### Snowy Biomes
+- Added Snow Bricks (available in 26.4 and later)
+
 # 5.3.3
 5.3.3 fixes an oversight where the team name on the points scoreboard did not
 show up correctly after generating a new card from the spawn preview
