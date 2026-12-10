@@ -1,3 +1,16 @@
+# 5.5.1
+5.5.1 adjusts the 26.4 item pool after playtesting and updates the jukebox icon.
+
+## Changelog
+- Updated the jukebox icon to match its new 26.4 texture
+- Server properties now point to this fork's release downloads and use the
+  matching resource pack for each variant
+
+## Item Pool Changes
+
+### Ice Caves
+- Removed Ice Ball, as it was too difficult to obtain
+
 # 5.5
 
 5.5 brings compatibility with all Minecraft versions from 1.21 to 26.4 and adds

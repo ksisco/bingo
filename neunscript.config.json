@@ -1,11 +1,11 @@
 {
 	"name": "Fetchr",
-	"version": "5.5",
+	"version": "5.5.1",
 	"target": "dist",
 	"vars": {
-		"version_long_name": "5.5",
+		"version_long_name": "5.5.1",
 		"repository": "ksisco/bingo",
-		"rp_version": "44",
+		"rp_version": "45",
 		"realms": false
 	},
 	"versions": {
