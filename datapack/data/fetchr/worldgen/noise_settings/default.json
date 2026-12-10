@@ -109,6 +109,7 @@
 			"level": "0"
 		}
 	},
+	"NEUN_SCRIPT remove default_block since 122": null,
 	"default_block": "minecraft:stone",
 	"default_fluid": "minecraft:water",
 	"disable_mob_generation": false,

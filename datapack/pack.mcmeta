@@ -1,9 +1,9 @@
 {
 	"pack": {
-		"pack_format": 121,
+		"pack_format": 129,
 		"min_format": 45,
-		"max_format": 121,
-		"supported_formats": [ 45, 121 ],
+		"max_format": 129,
+		"supported_formats": [ 45, 129 ],
 		"description": "Fetchr"
 	}
 }

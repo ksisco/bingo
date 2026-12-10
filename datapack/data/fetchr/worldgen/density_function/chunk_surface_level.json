@@ -1,7 +1,25 @@
 {
 	"NEUN_SCRIPT remove_self until 118": null,
-	"type": "minecraft:interpolated",
-	"cell_size_xz": 16,
-	"cell_size_y": 1,
-	"input": "fetchr:preliminary_surface_level"
+	"NEUN_SCRIPT merge until 125": {
+		"type": "minecraft:interpolated",
+		"cell_size_xz": 16,
+		"cell_size_y": 1
+	},
+	"NEUN_SCRIPT remove x until 125": null,
+	"NEUN_SCRIPT remove y until 125": null,
+	"NEUN_SCRIPT remove z until 125": null,
+	"type": "minecraft:upscale",
+	"input": "fetchr:preliminary_surface_level",
+	"x": {
+		"cell_size": 16,
+		"mode": "interpolate_linear"
+	},
+	"y": {
+		"cell_size": 1,
+		"mode": "interpolate_linear"
+	},
+	"z": {
+		"cell_size": 16,
+		"mode": "interpolate_linear"
+	}
 }
